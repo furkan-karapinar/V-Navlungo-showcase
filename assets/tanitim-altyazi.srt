@@ -1,0 +1,98 @@
+﻿1
+00:00:00,350 --> 00:00:05,013
+Shopify'da satış yapan bir tekstil firmasında,
+her iade iki ayrı ekranda elle işleniyordu.
+
+2
+00:00:05,483 --> 00:00:09,266
+Çalışan önce kargo panelinde siparişi
+buluyor, iade kodunu oluşturuyordu.
+
+3
+00:00:09,736 --> 00:00:13,207
+Sonra Shopify'a dönüp iadeyi onaylıyor, takip numarasını yazıyordu.
+
+4
+00:00:13,677 --> 00:00:16,112
+Sıradaki iadede aynı adımlar baştan başlıyordu.
+
+5
+00:00:16,582 --> 00:00:18,071
+Burada bir hata pahalıydı.
+
+6
+00:00:18,271 --> 00:00:21,484
+Aynı iadeye iki kez kod üretmek, iki kez ücret ödemek demekti.
+
+7
+00:00:21,954 --> 00:00:25,270
+Bunun için, iki tarafı birbirine bağlayan V-Navlungo'yu yazdım.
+
+8
+00:00:25,740 --> 00:00:29,626
+Program belirli aralıklarla, Shopify'da bekleyen iade taleplerini topluyor.
+
+9
+00:00:30,096 --> 00:00:32,324
+Kargo panelini bir çalışan gibi kullanıyor.
+
+10
+00:00:32,524 --> 00:00:35,632
+Siparişi buluyor, kodu oluşturuyor, takip numarasını okuyor.
+
+11
+00:00:36,102 --> 00:00:39,315
+Ardından Shopify'da iadeyi onaylayıp numarayı kendisi yazıyor.
+
+12
+00:00:39,785 --> 00:00:43,052
+En çok, aynı iadeye ikinci kez kod üretmemesine önem verdim.
+
+13
+00:00:43,522 --> 00:00:47,977
+Program önce iadeyi kalıcı bir deftere yazıyor,
+Oluştur düğmesine ondan sonra basıyor.
+
+14
+00:00:48,447 --> 00:00:52,334
+Defterde kaydı olan iadeye, program
+kapanıp açılsa bile yeni kod üretmiyor.
+
+15
+00:00:52,803 --> 00:00:57,208
+Kod oluştu ama okunamadıysa yenisini
+üretmiyor, iadeyi kilitleyip çalışana bırakıyor.
+
+16
+00:00:57,678 --> 00:01:01,305
+Shopify tarafı yarım kalırsa, sonraki seferde aynı kodla devam ediyor.
+
+17
+00:01:01,775 --> 00:01:06,334
+Program, yoldaki iade kargolarını da izliyor,
+teslim edilenleri Telegram'dan bildiriyor.
+
+18
+00:01:06,804 --> 00:01:09,602
+Firma, iadeleri tek tek elle işleme yükünden kurtuldu.
+
+19
+00:01:10,072 --> 00:01:13,181
+Çalışan, bu adımlara giden zamanı başka işlere ayırabiliyor.
+
+20
+00:01:13,381 --> 00:01:15,039
+Takılan iade olursa ona bakıyor.
+
+21
+00:01:15,509 --> 00:01:18,670
+Numarayı yanlış yazma ve iki kez ücret ödeme riski de azaldı.
+
+22
+00:01:19,140 --> 00:01:20,746
+Projeyi tek başıma geliştirdim.
+
+23
+00:01:21,216 --> 00:01:24,946
+Başka sorunları nasıl çözdüğümü GitHub'daki projelerimde görebilirsiniz.
+
